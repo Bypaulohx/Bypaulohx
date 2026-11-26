@@ -2,7 +2,7 @@
 
 **`Estudante de Análise e Desenvolvimento de Sistemas`**
 
-Olá! Meu nome é Paulo Henrique, tenho 20 anos e sou natural de Ourilândia do Norte, no Pará. Desde a infância, sempre fui movido pela curiosidade — queria entender como os aparelhos funcionavam, desmontava brinquedos para ver o que havia dentro e me fascinava com qualquer coisa que envolvesse tecnologia. Essa inquietação virou paixão, e hoje é o que me impulsiona a seguir nessa área.
+Olá! Meu nome é Paulo Henrique, tenho 21 anos e sou natural de Ourilândia do Norte, no Pará. Desde a infância, sempre fui movido pela curiosidade, queria entender como os aparelhos funcionavam, desmontava brinquedos para ver o que havia dentro e me fascinava com qualquer coisa que envolvesse tecnologia. Essa inquietação virou paixão, e hoje é o que me impulsiona a seguir nessa área.
 
 Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na FASEC. Estou sempre em busca de novos desafios, aprendizados e oportunidades para crescer tanto pessoal quanto profissionalmente. A cada projeto, a cada código escrito, descubro novas formas de transformar ideias em soluções reais.
 
